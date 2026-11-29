@@ -4,20 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hangkai You</title>
-  <meta name="description" content="Hangkai You — PhD candidate in Forestry at the University of Wisconsin–Madison. Forest canopy structure, LiDAR, remote sensing, and land surface modeling.">
+  <meta name="description" content="Hangkai You, PhD candidate in Forestry at the University of Wisconsin–Madison. Forest edges, canopy structure, LiDAR, remote sensing, and biosphere modeling.">
+  <meta property="og:title" content="Hangkai You">
+  <meta property="og:description" content="PhD candidate at UW–Madison studying how human activities and climate change reshape terrestrial ecosystems, through remote sensing and Earth system modeling.">
+  <meta property="og:image" content="https://youhangkai.github.io/assets/img/feature_global_edges.jpg">
+  <meta property="og:type" content="website">
   <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..560&family=Inter:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="/assets/css/main.css?v=3">
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css?v=4">
 </head>
 <body>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/">Hangkai You</a>
+      <a class="brand" href="/"><img src="/assets/img/favicon.svg" alt="">Hangkai You</a>
       <nav class="nav">
         <a href="/" class="active">About</a>
         <a href="/#research">Research</a>
@@ -32,14 +35,14 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero hero--home">
       <div class="wrap">
         <div class="hero-grid">
-          <div class="reveal">
+          <div>
             <p class="eyebrow">PhD Candidate · UW–Madison</p>
             <h1>Hangkai You</h1>
             <p class="role">Landscape ecologist in a changing world</p>
-            <p class="intro">Hangkai You is studying how human activities and climate change reshape terrestrial ecosystems through remote sensing and Earth system modeling.</p>
+            <p class="intro">I study how human activities and climate change reshape terrestrial ecosystems, using remote sensing and Earth system modeling.</p>
             <p class="affil">Department of Forest and Wildlife Ecology · University of Wisconsin–Madison</p>
             <div class="linkrow">
               <a class="btn btn--primary" href="mailto:hyou34@wisc.edu">
@@ -54,77 +57,119 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>CV</a>
             </div>
           </div>
-          <img class="portrait reveal" src="/assets/img/profile.jpg" alt="Hangkai You" onerror="this.style.display='none'">
+          <img class="portrait" src="/assets/img/profile.jpg" alt="Hangkai You" onerror="this.style.display='none'">
         </div>
+      </div>
+      <div class="transect" aria-hidden="true">
+        <img src="/assets/img/transect.svg" alt="">
+        <div class="transect-scale"><div class="wrap"><span>Illustration: a forest edge as a laser scanner sees it</span></div></div>
       </div>
     </section>
 
     <div class="wrap">
 
       <section class="section reveal">
-        <div class="readable">
-          <h2>About</h2>
-          <p>I am a Ph.D. candidate in the
-            <a href="https://forestandwildlifeecology.wisc.edu/">Department of Forest and Wildlife Ecology</a>
-            at the University of Wisconsin–Madison, advised by Prof. Min Chen in the
-            <a href="https://globalchange.cals.wisc.edu/">Global Change Research Laboratory</a>.
-            I earned my bachelor's degree in Spatial Information and Digital Technology from the
-            University of Electronic Science and Technology of China.</p>
-          <p>My doctoral research assesses the distribution, dynamics, drivers, and impacts of forest edges from regional to global scales by integrating multisource remote sensing and land-surface modeling. Alongside this, I develop <a href="https://github.com/UW-GCRL/ibis">IBIS 3.0</a>, a GPU-ready rewrite of the IBIS biosphere model in JAX whose carbon-only version is now public on GitHub, and I am also exploring climate change and food security, Antarctic greening, seasonal wetland mapping, mammal migration, and human adaptation to climate change.</p>
+        <div class="about-grid">
+          <div>
+            <h2>About</h2>
+            <p>I am a Ph.D. candidate in the
+              <a href="https://forestandwildlifeecology.wisc.edu/">Department of Forest and Wildlife Ecology</a>
+              at the University of Wisconsin–Madison, advised by Prof. Min Chen in the
+              <a href="https://globalchange.cals.wisc.edu/">Global Change Research Laboratory</a>.
+              I earned my bachelor's degree in Spatial Information and Digital Technology from the
+              University of Electronic Science and Technology of China.</p>
+            <p>My doctoral research assesses the distribution, dynamics, drivers, and impacts of forest edges from regional to global scales by integrating multisource remote sensing and land-surface modeling. Alongside this, I develop <a href="https://github.com/UW-GCRL/ibis">IBIS 3.0</a>, a GPU-ready rewrite of the IBIS biosphere model in JAX whose carbon-only version is now public on GitHub, and I am also exploring climate change and food security, Antarctic greening, seasonal wetland mapping, mammal migration, and human adaptation to climate change.</p>
+          </div>
+          <aside class="news" aria-label="News">
+            <h2>News</h2>
+            <ul>
+              <li><time datetime="2026-11-20">Nov 2026</time>Our monthly 30 m leaf area index dataset for the contiguous United States is published in <a href="https://doi.org/10.1038/s41597-026-08731-w"><em>Scientific Data</em></a>.</li>
+              <li><time datetime="2026-10-30">Oct 2026</time>The carbon-only version of <a href="https://github.com/UW-GCRL/ibis">IBIS 3.0</a> is public on GitHub.</li>
+              <li><time datetime="2026-10-05">Oct 2026</time>“Episodic changes in global forest edges in the 21st century” is published in <a href="https://doi.org/10.1038/s41467-026-78347-6"><em>Nature Communications</em></a>.</li>
+            </ul>
+          </aside>
         </div>
       </section>
 
       <section class="section reveal" id="research">
         <div class="section-head"><h2>Research</h2></div>
-        <div class="card-grid cols-3">
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 7l8 4 8-4M4 12l8 4 8-4M4 17l8 4 8-4"/></svg></span>
-            <h3>LiDAR for forest structure</h3>
-            <p>Terrestrial, drone, and airborne laser scanning for tree extraction, leaf area index, gap fraction, canopy top height, and 3D canopy reconstruction.</p>
-            <div class="chips"><span class="chip">TLS</span><span class="chip">ALS</span><span class="chip">LAI</span><span class="chip">point clouds</span></div>
+        <div class="theme-grid">
+          <article class="theme">
+            <figure>
+              <img src="/assets/img/feature_global_edges.jpg" alt="World map of forest edge length in 2000" loading="lazy" width="960" height="467">
+              <figcaption>Forest edge length in 2000. You et al., <em>Nature Communications</em> (2026).</figcaption>
+            </figure>
+            <div class="theme-body">
+              <div class="theme-num">01</div>
+              <h3>Forest edges</h3>
+              <p>Mapping forest edges from the United States to the globe: where they are, how they change, which disturbances drive them, and what they mean for ecosystem function.</p>
+              <div class="theme-links">
+                <a href="https://doi.org/10.1038/s41467-026-78347-6">Paper</a>
+                <a href="https://github.com/youhangkai/Global_forest_edge_dynamics">Code</a>
+              </div>
+            </div>
           </article>
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15a7 7 0 0 1 4-4M3 19a11 11 0 0 1 8-8"/><circle cx="6" cy="18" r="1.5"/><path d="m14 6 4 4M16 4l4 4-3 3-4-4z"/></svg></span>
-            <h3>Spaceborne remote sensing</h3>
-            <p>Mapping vegetation structure and traits from imaging spectroscopy and radar, including PRISMA, NEON AOP, CYGNSS, and Sentinel-1.</p>
-            <div class="chips"><span class="chip">PRISMA</span><span class="chip">NEON AOP</span><span class="chip">Sentinel-1</span></div>
+          <article class="theme">
+            <figure>
+              <img src="/assets/img/feature_conus_lai.jpg" alt="Map of July leaf area index over the contiguous United States" loading="lazy" width="960" height="630">
+              <figcaption>July leaf area index, contiguous United States. You et al., <em>Scientific Data</em> (2026).</figcaption>
+            </figure>
+            <div class="theme-body">
+              <div class="theme-num">02</div>
+              <h3>Vegetation structure from LiDAR and satellites</h3>
+              <p>Terrestrial, drone, and airborne laser scanning for tree extraction, leaf area index, gap fraction, and canopy height, and satellite records such as a monthly 30 m leaf area index for the contiguous United States.</p>
+              <div class="theme-links">
+                <a href="https://doi.org/10.1038/s41597-026-08731-w">Paper</a>
+                <a href="https://doi.org/10.5281/zenodo.23374236">Data</a>
+                <a href="https://github.com/UW-GCRL/CONUS-30m-LAI-mapping">Code</a>
+              </div>
+            </div>
           </article>
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 9-10 1 6-2 11-6 13"/><path d="M11 20c0-4 2-7 5-9"/></svg></span>
-            <h3>Plant functional traits</h3>
-            <p>Geospatial gradients of leaf and canopy traits across species and biomes, and the ecological strategies that shape their distribution.</p>
-            <div class="chips"><span class="chip">leaf traits</span><span class="chip">canopy traits</span><span class="chip">biogeography</span></div>
+          <article class="theme">
+            <figure>
+              <img src="/assets/img/feature_ibis_gpp.jpg" alt="World map of gross primary production simulated by IBIS 3.0" loading="lazy" width="960" height="558">
+              <figcaption>Gross primary production, 2001–2010 mean, from the IBIS 3.0 release run.</figcaption>
+            </figure>
+            <div class="theme-body">
+              <div class="theme-num">03</div>
+              <h3>Biosphere and land surface modeling</h3>
+              <p>IBIS 3.0, a GPU-ready, differentiable rewrite of the Integrated Biosphere Simulator in JAX with revised canopy, phenology, fire, and wetland methane schemes, alongside CLM5 and ELM/E3SM experiments on how canopy structure shapes water and carbon fluxes.</p>
+              <div class="theme-links">
+                <a href="https://github.com/UW-GCRL/ibis">IBIS 3.0 on GitHub</a>
+              </div>
+            </div>
           </article>
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 7v13l6-3 6 3 6-3V4l-6 3-6-3z"/><path d="M9 4v13M15 7v13"/></svg></span>
-            <h3>Forest edges</h3>
-            <p>Global and regional mapping of forest edges, their dynamics, disturbance drivers, and consequences for ecosystem function.</p>
-            <div class="chips"><span class="chip">edge dynamics</span><span class="chip">disturbance</span></div>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5S5 10 5 15a7 7 0 0 0 14 0c0-5-7-12.5-7-12.5z"/></svg></span>
-            <h3>Forest hydrology</h3>
-            <p>How canopy structure controls water fluxes: evapotranspiration, rainfall interception, and the link between form and forest water use.</p>
-            <div class="chips"><span class="chip">evapotranspiration</span><span class="chip">interception</span></div>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 3v18M4 7.5l8 4.5 8-4.5"/></svg></span>
-            <h3>Land surface modeling</h3>
-            <p>Representing forest structure and function in Earth system models with CLM5 and ELM/E3SM, from canopy processes to global biogeochemistry.</p>
-            <div class="chips"><span class="chip">CLM5</span><span class="chip">ELM/E3SM</span></div>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg></span>
-            <h3>Differentiable biosphere modeling</h3>
-            <p>Rebuilding the Integrated Biosphere Simulator (IBIS) in JAX as a GPU-ready, differentiable biosphere model, with revised canopy, phenology, fire, and methane schemes calibrated against flux towers. The carbon-only version, <a href="https://github.com/UW-GCRL/ibis">IBIS 3.0</a>, is public on GitHub.</p>
-            <div class="chips"><span class="chip">IBIS</span><span class="chip">JAX</span><span class="chip">GPU</span><span class="chip">FLUXNET</span></div>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7.5c0-1.5 1-2 1-3.5M12 7.5c0-1.5 1-2 1-3.5M16 7.5c0-1.5 1-2 1-3.5"/></svg></span>
-            <h3>Climate change and food security</h3>
-            <p>How humid heat affects livestock production and the cost of animal-source foods across regions, linking empirical production responses with the GCAM integrated assessment model.</p>
-            <div class="chips"><span class="chip">livestock</span><span class="chip">humid heat</span><span class="chip">GCAM</span><span class="chip">food costs</span></div>
-          </article>
+        </div>
+
+        <div class="also">
+          <div class="also-title">Also working on</div>
+          <div class="also-grid">
+            <div class="also-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 4.5 20 4c.5 10-4.5 15-13.5 15"/><path d="M4 21c2.5-5.5 6-9.5 11-12"/><path d="M9.5 13.2 9 9.5M12.6 10.8l3.9.4"/></svg>
+              <strong>Plant functional traits</strong>
+              <span>Leaf and canopy traits across species and biomes from imaging spectroscopy.</span>
+            </div>
+            <div class="also-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s-6 6.6-6 11a6 6 0 0 0 12 0c0-4.400-6-11-6-11z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg>
+              <strong>Forest hydrology</strong>
+              <span>How canopy height and structure control evapotranspiration and rainfall interception.</span>
+            </div>
+            <div class="also-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c0-2 1-3.500 0-5-1 1.500 0 3 0 5z"/><path d="M12 12c-1-2.200-2.600-3-4.500-3 0 2.200 1.600 3.600 4.500 3zM12 12c1-2.200 2.600-3 4.500-3 0 2.200-1.600 3.600-4.500 3zM12 16.500c-1-2.200-2.600-3-4.500-3 0 2.200 1.600 3.600 4.500 3zM12 16.500c1-2.200 2.600-3 4.500-3 0 2.200-1.600 3.600-4.500 3z"/></svg>
+              <strong>Climate change and food security</strong>
+              <span>Humid heat, livestock production, and the cost of animal-source foods.</span>
+            </div>
+            <div class="also-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2.500 19 6.500-11 4 6.500 2.500-3.500 6 8z"/><path d="m6.800 11.700 2.200 1.300 2-1.800"/><path d="M17.500 4.500v3M16 6h3"/></svg>
+              <strong>Antarctic greening</strong>
+              <span>Satellite records of vegetation change on the Antarctic continent and its drivers.</span>
+            </div>
+            <div class="also-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.500 17c1.600-1.300 3.200-1.300 4.800 0s3.200 1.300 4.700 0 3.200-1.300 4.800 0 3.100 1.300 4.700 0"/><path d="M2.500 21c1.600-1.300 3.200-1.300 4.800 0s3.200 1.300 4.700 0 3.200-1.300 4.800 0 3.100 1.300 4.700 0"/><path d="M8 13V5M8 5c-1.500.3-2.500 1.500-2.500 3M12.500 13V3.500M12.500 6.500c1.600.2 2.700 1.300 3 3M16.500 13V8"/></svg>
+              <strong>Seasonal wetlands</strong>
+              <span>Mapping wetland extent through the year with CYGNSS and Sentinel-1.</span>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -205,17 +250,19 @@
       </section>
 
       <section class="section reveal">
-        <div class="readable">
-          <h2>Contact</h2>
-          <p>Room 110, 1630 Linden Drive, Madison, WI 53706<br>
-            <a href="mailto:hyou34@wisc.edu">hyou34@wisc.edu</a></p>
+        <div class="section-head"><h2>Contact</h2></div>
+        <div class="contact-grid">
+          <ul class="contact-list">
+            <li><span class="k">Email</span><span><a href="mailto:hyou34@wisc.edu">hyou34@wisc.edu</a></span></li>
+            <li><span class="k">Office</span><span>Room 110, 1630 Linden Drive, Madison, WI 53706</span></li>
+            <li><span class="k">Lab</span><span><a href="https://globalchange.cals.wisc.edu/">Global Change Research Laboratory</a>, Department of Forest and Wildlife Ecology, UW–Madison</span></li>
+            <li><span class="k">Profiles</span><span><a href="https://scholar.google.com/citations?user=zOLpygsAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://github.com/youhangkai">GitHub</a> · <a href="https://www.researchgate.net/profile/Hangkai-You">ResearchGate</a></span></li>
+          </ul>
+          <figure class="globe">
+            <div id="globe" data-src="/assets/img/globe.svg?v=4"><noscript><img src="/assets/img/globe.svg" alt="Globe showing Madison, Wisconsin and Suzhou, China"></noscript></div>
+            <figcaption><span class="dot dot--now"></span>Based in <strong>Madison, WI</strong> &nbsp; <span class="dot dot--home"></span>from <strong>Suzhou, China</strong></figcaption>
+          </figure>
         </div>
-      </section>
-
-      <section class="section reveal">
-        <div class="section-head"><h2>On the map</h2></div>
-        <div id="map" class="leaflet-map" role="img" aria-label="Map showing Madison, Wisconsin and Suzhou, China"></div>
-        <p class="map-caption">Based in <strong>Madison, WI</strong> · originally from <strong>Suzhou, China</strong>.</p>
       </section>
 
     </div>
@@ -233,27 +280,6 @@
   </footer>
 
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-  <script>
-  (function () {
-    if (typeof L === "undefined" || !document.getElementById("map")) return;
-    var madison = [43.0731, -89.4012], suzhou = [31.2989, 120.5853];
-    var dark = document.documentElement.getAttribute("data-theme") === "dark";
-    var tiles = dark
-      ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-      : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
-    var map = L.map("map", { scrollWheelZoom: false, zoomControl: true, worldCopyJump: true });
-    L.tileLayer(tiles, { maxZoom: 18, attribution: '&copy; OpenStreetMap &copy; CARTO' }).addTo(map);
-    function pin(latlng, label, color) {
-      L.circleMarker(latlng, { radius: 8, color: "#fff", weight: 2, fillColor: color, fillOpacity: 1 })
-        .addTo(map)
-        .bindTooltip(label, { permanent: true, direction: "top", offset: [0, -8], className: "map-label" });
-    }
-    pin(madison, "Madison, WI — now", "#2f6b54");
-    pin(suzhou, "Suzhou, China — hometown", "#b5642f");
-    L.polyline([madison, suzhou], { color: dark ? "#6fc09c" : "#2f6b54", weight: 1.5, opacity: .55, dashArray: "5,7" }).addTo(map);
-    map.fitBounds([madison, suzhou], { padding: [55, 55] });
-  })();
-  </script>
-  <script src="/assets/js/main.js?v=3" defer></script>
+  <script src="/assets/js/main.js?v=4" defer></script>
 </body>
 </html>

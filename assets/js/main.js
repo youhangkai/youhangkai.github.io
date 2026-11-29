@@ -34,6 +34,15 @@
     reveals.forEach(function (el) { el.classList.add("in"); });
   }
 
+  /* ---- globe: inline the SVG so it follows the theme colours ---- */
+  var globe = document.getElementById("globe");
+  if (globe && window.fetch) {
+    fetch(globe.getAttribute("data-src"))
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (svg) { globe.innerHTML = svg; })
+      .catch(function () { globe.innerHTML = '<img src="/assets/img/globe.svg" alt="Globe showing Madison, Wisconsin and Suzhou, China">'; });
+  }
+
   /* ---- publication filters ---- */
   var filterBar = document.querySelector(".filters");
   if (filterBar) {
